@@ -1,0 +1,24 @@
+{
+  "name": "lateron",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LaterOn — Voice-first personal productivity and reminder application. Capture now. Remember later.",
+  "workspaces": [
+    "packages/shared",
+    "apps/web"
+  ],
+  "scripts": {
+    "build": "npm run build -w @lateron/shared && npm run build -w @lateron/web",
+    "build:shared": "npm run build -w @lateron/shared",
+    "build:web": "npm run build -w @lateron/web",
+    "dev:web": "npm run build -w @lateron/shared && npm run dev -w @lateron/web",
+    "dev:mobile": "npm --prefix apps/mobile run start",
+    "test": "npm run test -w @lateron/shared",
+    "test:watch": "npm run test:watch -w @lateron/shared",
+    "typecheck": "npm run typecheck -w @lateron/shared && npm run typecheck -w @lateron/web",
+    "clean": "node -e \"const fs=require('fs');['packages/shared/dist','apps/web/.next'].forEach(p=>fs.rmSync(p,{recursive:true,force:true}))\""
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

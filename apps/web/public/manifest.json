@@ -1,0 +1,31 @@
+{
+  "name": "LaterOn",
+  "short_name": "LaterOn",
+  "description": "Capture now. Remember later. Voice-first personal reminder assistant.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F9FC",
+  "theme_color": "#4F6DF5",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Voice Capture",
+      "short_name": "Speak",
+      "description": "Quickly speak a reminder",
+      "url": "/?capture=voice"
+    },
+    {
+      "name": "Today's Reminders",
+      "short_name": "Today",
+      "url": "/?section=today"
+    }
+  ]
+}

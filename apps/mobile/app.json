@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "LaterOn",
+    "slug": "lateron",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "lateron",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#4F6DF5"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.lateron.mobile",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "LaterOn uses the microphone only while you speak a reminder. Raw audio is never stored.",
+        "NSSpeechRecognitionUsageDescription": "LaterOn converts your spoken reminders into editable text on-device where supported."
+      }
+    },
+    "android": {
+      "package": "app.lateron.mobile",
+      "permissions": [
+        "RECORD_AUDIO",
+        "POST_NOTIFICATIONS",
+        "SCHEDULE_EXACT_ALARM",
+        "RECEIVE_BOOT_COMPLETED",
+        "VIBRATE"
+      ],
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "data": [{ "scheme": "lateron" }],
+          "category": ["BROWSABLE", "DEFAULT"]
+        }
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-secure-store",
+      [
+        "expo-notifications",
+        {
+          "color": "#4F6DF5",
+          "defaultChannel": "lateron-reminders"
+        }
+      ]
+    ]
+  }
+}
